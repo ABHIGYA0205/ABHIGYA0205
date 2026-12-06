@@ -1,0 +1,266 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Abhigya Sachdeva — Terminal Hacking Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0d14" />
+      <stop offset="55%" stop-color="#161824" />
+      <stop offset="100%" stop-color="#101320" />
+    </linearGradient>
+
+    <radialGradient id="glowCenter" cx="78%" cy="62%" r="48%">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.16" />
+      <stop offset="55%" stop-color="#bb9af7" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0b0d14" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7aa2f7" />
+      <stop offset="50%" stop-color="#7dcfff" />
+      <stop offset="100%" stop-color="#bb9af7" />
+    </linearGradient>
+
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0" />
+      <stop offset="50%" stop-color="#7dcfff" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#7aa2f7" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="packetGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0" />
+      <stop offset="50%" stop-color="#7dcfff" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#9ece6a" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="gridPattern" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#7aa2f7" stroke-opacity="0.08" stroke-width="1" />
+    </pattern>
+
+    <clipPath id="windowClip">
+      <rect x="16" y="16" width="1168" height="288" rx="14" ry="14" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    }
+    .prompt-user { fill: #9ece6a; font-weight: 700; font-size: 16px; }
+    .prompt-path { fill: #7aa2f7; font-weight: 700; font-size: 16px; }
+    .prompt-sym  { fill: #bb9af7; font-weight: 700; font-size: 16px; }
+    .cmd         { fill: #c0caf5; font-size: 16px; }
+    .out-title   { fill: #7dcfff; font-weight: 700; font-size: 26px; letter-spacing: 0.5px; }
+    .out-sub     { fill: #a9b1d6; font-size: 15px; }
+    .out-ok      { fill: #9ece6a; font-weight: 700; font-size: 14px; }
+    .out-tag     { fill: #bb9af7; font-size: 14px; }
+    .title-bar   { fill: #787c99; font-size: 13px; }
+    .live-text   { fill: #9ece6a; font-weight: 700; font-size: 12px; letter-spacing: 1.5px; }
+    .matrix      { fill: #7dcfff; font-size: 12px; opacity: 0.22; }
+    .matrix-dim  { fill: #9ece6a; font-size: 11px; opacity: 0.16; }
+
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes scan {
+      0% { transform: translateY(-40px); }
+      100% { transform: translateY(320px); }
+    }
+    @keyframes pulseRing {
+      0% { r: 16; opacity: 0.85; }
+      100% { r: 74; opacity: 0; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(0.85); }
+    }
+    @keyframes matrixFallA {
+      0% { transform: translateY(-160px); opacity: 0; }
+      15% { opacity: 0.28; }
+      85% { opacity: 0.22; }
+      100% { transform: translateY(220px); opacity: 0; }
+    }
+    @keyframes matrixFallB {
+      0% { transform: translateY(-200px); opacity: 0; }
+      20% { opacity: 0.22; }
+      80% { opacity: 0.18; }
+      100% { transform: translateY(200px); opacity: 0; }
+    }
+    @keyframes packetFlow {
+      0% { stroke-dashoffset: 360; }
+      100% { stroke-dashoffset: -360; }
+    }
+    @keyframes gridShift {
+      0% { transform: translate(0px, 0px); }
+      100% { transform: translate(36px, 36px); }
+    }
+    @keyframes glowPulse {
+      0%, 100% { opacity: 0.65; }
+      50% { opacity: 1; }
+    }
+    @keyframes fadeLine1 {
+      0%, 8% { opacity: 0; }
+      14%, 100% { opacity: 1; }
+    }
+    @keyframes fadeLine2 {
+      0%, 24% { opacity: 0; }
+      32%, 100% { opacity: 1; }
+    }
+    @keyframes fadeLine3 {
+      0%, 44% { opacity: 0; }
+      52%, 100% { opacity: 1; }
+    }
+
+    .cursor    { animation: blink 1s step-end infinite; }
+    .scanline  { animation: scan 4.8s linear infinite; }
+    .ring1     { animation: pulseRing 3s ease-out infinite; }
+    .ring2     { animation: pulseRing 3s ease-out 1.5s infinite; }
+    .live-dot  { animation: pulseDot 1.6s ease-in-out infinite; transform-origin: center; }
+    .bg-grid   { animation: gridShift 8s linear infinite; }
+    .bg-glow   { animation: glowPulse 4.5s ease-in-out infinite; }
+    .m-fall-1  { animation: matrixFallA 5.2s linear infinite; }
+    .m-fall-2  { animation: matrixFallB 6.8s linear 1.2s infinite; }
+    .m-fall-3  { animation: matrixFallA 7.4s linear 2.4s infinite; }
+    .m-fall-4  { animation: matrixFallB 5.9s linear 0.6s infinite; }
+    .pkt-1     { stroke-dasharray: 90 270; animation: packetFlow 3.4s linear infinite; }
+    .pkt-2     { stroke-dasharray: 70 290; animation: packetFlow 4.2s linear 1.1s infinite; }
+    .pkt-3     { stroke-dasharray: 110 250; animation: packetFlow 5.0s linear 2.0s infinite; }
+    .line-1    { animation: fadeLine1 6s ease-out infinite alternate; }
+    .line-2    { animation: fadeLine2 6s ease-out infinite alternate; }
+    .line-3    { animation: fadeLine3 6s ease-out infinite alternate; }
+  </style>
+
+  <!-- Outer frame -->
+  <rect x="16" y="16" width="1168" height="288" rx="14" ry="14" fill="url(#bgGrad)" stroke="#7aa2f7" stroke-opacity="0.38" stroke-width="1.5" />
+
+  <g clip-path="url(#windowClip)">
+    <!-- Animated drifting cyber grid -->
+    <rect x="-36" y="-36" width="1272" height="392" fill="url(#gridPattern)" class="bg-grid" />
+
+    <!-- Pulsing ambient cyber glow -->
+    <rect x="16" y="16" width="1168" height="288" fill="url(#glowCenter)" class="bg-glow" />
+
+    <!-- Animated network circuit lines & moving data packets -->
+    <g fill="none" stroke-width="1.5" opacity="0.55">
+      <path d="M 16 112 L 420 112 L 460 142 L 1184 142" stroke="#7aa2f7" stroke-opacity="0.14" />
+      <path d="M 16 112 L 420 112 L 460 142 L 1184 142" stroke="url(#packetGrad)" class="pkt-1" />
+
+      <path d="M 16 206 L 680 206 L 720 176 L 1184 176" stroke="#bb9af7" stroke-opacity="0.14" />
+      <path d="M 16 206 L 680 206 L 720 176 L 1184 176" stroke="url(#packetGrad)" class="pkt-2" />
+
+      <path d="M 16 264 L 540 264 L 580 238 L 1184 238" stroke="#9ece6a" stroke-opacity="0.12" />
+      <path d="M 16 264 L 540 264 L 580 238 L 1184 238" stroke="url(#packetGrad)" class="pkt-3" />
+    </g>
+
+    <!-- Animated falling binary / hex matrix columns in background -->
+    <g class="mono matrix m-fall-1">
+      <text x="680" y="90">01 7F A3 443</text>
+      <text x="680" y="112">SYN_ACK 0x9C</text>
+      <text x="680" y="134">10 11 E4 TLS</text>
+      <text x="680" y="156">0x4D 200 OK</text>
+    </g>
+    <g class="mono matrix-dim m-fall-2">
+      <text x="830" y="80">FF 0A 88 22</text>
+      <text x="830" y="102">SHA256 PASS</text>
+      <text x="830" y="124">01 10 01 11</text>
+      <text x="830" y="146">WS_OPEN 34ms</text>
+    </g>
+    <g class="mono matrix m-fall-3">
+      <text x="975" y="75">0xB1 OWASP</text>
+      <text x="975" y="97">10.13.37.1</text>
+      <text x="975" y="119">443/HTTPS</text>
+      <text x="975" y="141">ECDH_P256</text>
+    </g>
+    <g class="mono matrix-dim m-fall-4">
+      <text x="1100" y="85">11 00 10</text>
+      <text x="1100" y="107">0x3E 0x7A</text>
+      <text x="1100" y="129">VERIFIED</text>
+      <text x="1100" y="151">ROOT_SEC</text>
+    </g>
+
+    <!-- Animated radar / node ping on right -->
+    <g transform="translate(1065, 225)">
+      <circle cx="0" cy="0" r="16" fill="none" stroke="#7dcfff" stroke-width="1.5" class="ring1" />
+      <circle cx="0" cy="0" r="16" fill="none" stroke="#bb9af7" stroke-width="1.5" class="ring2" />
+      <circle cx="0" cy="0" r="6" fill="#7aa2f7" />
+      <circle cx="0" cy="0" r="2.5" fill="#9ece6a" />
+    </g>
+
+    <!-- Terminal top bar -->
+    <rect x="16" y="16" width="1168" height="38" fill="#16161e" />
+    <line x1="16" y1="54" x2="1184" y2="54" stroke="#7aa2f7" stroke-opacity="0.22" stroke-width="1" />
+
+    <!-- Traffic light dots -->
+    <circle cx="42" cy="35" r="6" fill="#f7768e" />
+    <circle cx="62" cy="35" r="6" fill="#e0af68" />
+    <circle cx="82" cy="35" r="6" fill="#9ece6a" />
+
+    <!-- Terminal title -->
+    <text x="600" y="39" text-anchor="middle" class="mono title-bar">abhigya@kali: ~/sec-ops — zsh</text>
+
+    <!-- LIVE status pill -->
+    <rect x="1080" y="24" width="84" height="22" rx="11" fill="#9ece6a" fill-opacity="0.12" stroke="#9ece6a" stroke-opacity="0.45" stroke-width="1" />
+    <circle cx="1096" cy="35" r="4" fill="#9ece6a" class="live-dot" />
+    <text x="1108" y="39" class="mono live-text">LIVE</text>
+
+    <!-- Terminal content -->
+    <g class="mono" transform="translate(46, 90)">
+      <!-- Prompt 1 -->
+      <text x="0" y="0">
+        <tspan class="prompt-user">abhigya</tspan>
+        <tspan class="prompt-sym">@</tspan>
+        <tspan class="prompt-path">sec-ops</tspan>
+        <tspan class="prompt-sym"> $ </tspan>
+        <tspan class="cmd">whoami --role</tspan>
+      </text>
+      <text x="0" y="38" class="out-title">ABHIGYA SACHDEVA</text>
+      <rect x="0" y="48" width="295" height="2.5" rx="1.25" fill="url(#accentGrad)" />
+
+      <!-- Prompt 2 -->
+      <g class="line-1" transform="translate(0, 82)">
+        <text x="0" y="0">
+          <tspan class="prompt-user">abhigya</tspan>
+          <tspan class="prompt-sym">@</tspan>
+          <tspan class="prompt-path">sec-ops</tspan>
+          <tspan class="prompt-sym"> $ </tspan>
+          <tspan class="cmd">cat ./mission.txt</tspan>
+        </text>
+        <text x="0" y="24" class="out-sub">Full-Stack Developer &amp; Ethical Hacker · Building secure real-time apps &amp; breaking systems</text>
+      </g>
+
+      <!-- Prompt 3 -->
+      <g class="line-2" transform="translate(0, 134)">
+        <text x="0" y="0">
+          <tspan class="prompt-user">abhigya</tspan>
+          <tspan class="prompt-sym">@</tspan>
+          <tspan class="prompt-path">sec-ops</tspan>
+          <tspan class="prompt-sym"> $ </tspan>
+          <tspan class="cmd">./status --active</tspan>
+        </text>
+        <text x="0" y="24">
+          <tspan class="out-ok">[+] ONLINE</tspan>
+          <tspan class="out-sub">  </tspan>
+          <tspan class="out-tag">GreedyBear OSS</tspan>
+          <tspan class="out-sub"> · </tspan>
+          <tspan class="out-tag">TryHackMe</tspan>
+          <tspan class="out-sub"> · </tspan>
+          <tspan class="out-tag">AppSec</tspan>
+          <tspan class="out-sub"> · </tspan>
+          <tspan class="out-tag">Real-Time AI</tspan>
+        </text>
+      </g>
+
+      <!-- Active cursor prompt -->
+      <g class="line-3" transform="translate(0, 184)">
+        <text x="0" y="0">
+          <tspan class="prompt-user">abhigya</tspan>
+          <tspan class="prompt-sym">@</tspan>
+          <tspan class="prompt-path">sec-ops</tspan>
+          <tspan class="prompt-sym"> $ </tspan>
+        </text>
+        <rect x="172" y="-13" width="9" height="17" fill="#7dcfff" class="cursor" />
+      </g>
+    </g>
+
+    <!-- Animated CRT scanline -->
+    <rect x="16" y="0" width="1168" height="36" fill="url(#scanGrad)" class="scanline" />
+  </g>
+</svg>
