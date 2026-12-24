@@ -14,7 +14,7 @@
 
 - <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%237aa2f7&width=16&height=16" alt="" /> **BTech. at Newton School of Technology, Rishihood University (2025–2028)** · CGPA **8.56/10**
 <!-- DYNAMIC:GREEDYBEAR:START -->
-- <img src="https://api.iconify.design/lucide/git-pull-request.svg?color=%237aa2f7&width=16&height=16" alt="" /> **Open-source contributor to [GreedyBear](https://github.com/GreedyBear-Project/GreedyBear)** — a threat intelligence platform for honeypot (T-Pot) data: [7 merged PRs](https://github.com/GreedyBear-Project/GreedyBear/pulls?q=is%3Apr+author%3AABHIGYA0205+is%3Amerged) covering a TanStack Table v9 migration, cached API responses, and feed-statistics fixes
+- <img src="https://api.iconify.design/lucide/git-pull-request.svg?color=%237aa2f7&width=16&height=16" alt="" /> **Open-source contributor to [GreedyBear](https://github.com/GreedyBear-Project/GreedyBear)** — a threat intelligence platform for honeypot (T-Pot) data: [8 merged PRs](https://github.com/GreedyBear-Project/GreedyBear/pulls?q=is%3Apr+author%3AABHIGYA0205+is%3Amerged) covering a TanStack Table v9 migration, cached API responses, and feed-statistics fixes
 <!-- DYNAMIC:GREEDYBEAR:END -->
 - <img src="https://api.iconify.design/lucide/award.svg?color=%237aa2f7&width=16&height=16" alt="" /> **Advent of Cyber 2025 — TryHackMe** ([certificate](https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-BLUZ6KOOIQ.pdf)): threat detection, networking, cryptography, web security &amp; incident response
 - <img src="https://api.iconify.design/lucide/handshake.svg?color=%237aa2f7&width=16&height=16" alt="" /> Open to **open-source collaboration, freelance projects, and internships**
@@ -91,11 +91,11 @@
 <summary>View latest public activity (auto-updated)</summary>
 
 <!-- DYNAMIC:ACTIVITY:START -->
+- `2026-12-23` · Opened PR [#1987](https://github.com/GreedyBear-Project/GreedyBear) in [GreedyBear-Project/GreedyBear](https://github.com/GreedyBear-Project/GreedyBear) — 
 - `2026-12-20` · Opened PR [#5](https://github.com/ABHIGYA0205/Neerza_Ice_cream_parlour) in [ABHIGYA0205/Neerza_Ice_cream_parlour](https://github.com/ABHIGYA0205/Neerza_Ice_cream_parlour) — 
 - `2026-12-20` · Opened PR [#4](https://github.com/ABHIGYA0205/Neerza_Ice_cream_parlour) in [ABHIGYA0205/Neerza_Ice_cream_parlour](https://github.com/ABHIGYA0205/Neerza_Ice_cream_parlour) — 
 - `2026-12-16` · Opened issue [#1948](https://github.com/GreedyBear-Project/GreedyBear/issues/1948) in [GreedyBear-Project/GreedyBear](https://github.com/GreedyBear-Project/GreedyBear) — gbctl update skips the downgrade check
 - `2026-12-05` · Opened issue [#1916](https://github.com/GreedyBear-Project/GreedyBear/issues/1916) in [GreedyBear-Project/GreedyBear](https://github.com/GreedyBear-Project/GreedyBear) — gbctl restore can leave the database empty or partially restored
-- `2026-12-04` · Opened PR [#3](https://github.com/ABHIGYA0205/Neerza_Ice_cream_parlour) in [ABHIGYA0205/Neerza_Ice_cream_parlour](https://github.com/ABHIGYA0205/Neerza_Ice_cream_parlour) —
 <!-- DYNAMIC:ACTIVITY:END -->
 
 </details>
@@ -131,5 +131,5 @@
 </p>
 
 <!-- DYNAMIC:FOOTER:START -->
-<p align="center"><sub>Auto-updated via GitHub Actions · Last synced: 2026-12-23 18:20 UTC</sub></p>
+<p align="center"><sub>Auto-updated via GitHub Actions · Last synced: 2026-12-24 03:54 UTC</sub></p>
 <!-- DYNAMIC:FOOTER:END -->
