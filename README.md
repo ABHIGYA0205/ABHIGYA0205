@@ -91,11 +91,11 @@
 <summary>View latest public activity (auto-updated)</summary>
 
 <!-- DYNAMIC:ACTIVITY:START -->
+- `2026-12-28` · Opened issue [#1994](https://github.com/GreedyBear-Project/GreedyBear/issues/1994) in [GreedyBear-Project/GreedyBear](https://github.com/GreedyBear-Project/GreedyBear) — Opening the dashboard editor directly can overwrite the saved layout
 - `2026-12-23` · Opened PR [#1987](https://github.com/GreedyBear-Project/GreedyBear) in [GreedyBear-Project/GreedyBear](https://github.com/GreedyBear-Project/GreedyBear) — 
 - `2026-12-20` · Opened PR [#5](https://github.com/ABHIGYA0205/Neerza_Ice_cream_parlour) in [ABHIGYA0205/Neerza_Ice_cream_parlour](https://github.com/ABHIGYA0205/Neerza_Ice_cream_parlour) — 
 - `2026-12-20` · Opened PR [#4](https://github.com/ABHIGYA0205/Neerza_Ice_cream_parlour) in [ABHIGYA0205/Neerza_Ice_cream_parlour](https://github.com/ABHIGYA0205/Neerza_Ice_cream_parlour) — 
 - `2026-12-16` · Opened issue [#1948](https://github.com/GreedyBear-Project/GreedyBear/issues/1948) in [GreedyBear-Project/GreedyBear](https://github.com/GreedyBear-Project/GreedyBear) — gbctl update skips the downgrade check
-- `2026-12-05` · Opened issue [#1916](https://github.com/GreedyBear-Project/GreedyBear/issues/1916) in [GreedyBear-Project/GreedyBear](https://github.com/GreedyBear-Project/GreedyBear) — gbctl restore can leave the database empty or partially restored
 <!-- DYNAMIC:ACTIVITY:END -->
 
 </details>
@@ -131,5 +131,5 @@
 </p>
 
 <!-- DYNAMIC:FOOTER:START -->
-<p align="center"><sub>Auto-updated via GitHub Actions · Last synced: 2026-12-28 03:40 UTC</sub></p>
+<p align="center"><sub>Auto-updated via GitHub Actions · Last synced: 2026-12-28 21:45 UTC</sub></p>
 <!-- DYNAMIC:FOOTER:END -->
